@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Peminjaman Mainan Konstruksi
 
 Proyek ini adalah aplikasi sederhana untuk menyewakan mainan konstruksi per jam.
@@ -32,3 +33,6 @@ Proyek ini adalah aplikasi sederhana untuk menyewakan mainan konstruksi per jam.
 - Masukkan durasi dalam jam
 - Tombol `Sewa` akan menghitung total biaya secara langsung
 - sewa harus lebih dari 0 jam
+=======
+# web_sewa_mainan
+>>>>>>> 64ebff276a77452f3b7126a2ac8aa46e70596084
