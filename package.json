@@ -1,0 +1,12 @@
+{
+  "name": "uas-peminjaman-mainan",
+  "version": "1.0.0",
+  "description": "Sistem peminjaman mainan konstruksi per jam dengan backend Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}

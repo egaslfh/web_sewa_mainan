@@ -1,0 +1,54 @@
+{
+    "toys": [
+        {
+            "id": 1,
+            "name": "Bulldozer Konstruksi",
+            "description": "Bulldozer mainan untuk menggali dan mendorong material konstruksi.",
+            "price_per_hour": 15000,
+            "status": "available",
+            "rented_at": null,
+            "rented_hours": 0,
+            "due_at": null
+        },
+        {
+            "id": 2,
+            "name": "Crane Mainan",
+            "description": "Kran mini untuk mengangkat balok dan barang konstruksi.",
+            "price_per_hour": 18000,
+            "status": "available",
+            "rented_at": null,
+            "rented_hours": 0,
+            "due_at": null
+        },
+        {
+            "id": 3,
+            "name": "Dump Truck",
+            "description": "Truk dumper mainan yang cocok untuk memuat dan memindahkan pasir.",
+            "price_per_hour": 12000,
+            "status": "available",
+            "rented_at": null,
+            "rented_hours": 0,
+            "due_at": null
+        },
+        {
+            "id": 4,
+            "name": "Excavator Mini",
+            "description": "Excavator mainan dengan lengan yang bisa digerakkan untuk memasang material.",
+            "price_per_hour": 16000,
+            "status": "available",
+            "rented_at": null,
+            "rented_hours": 0,
+            "due_at": null
+        },
+        {
+            "id": 5,
+            "name": "Mixer Truck",
+            "description": "Mobil mixer beton mainan untuk melengkapi proyek konstruksi.",
+            "price_per_hour": 14000,
+            "status": "available",
+            "rented_at": null,
+            "rented_hours": 0,
+            "due_at": null
+        }
+    ]
+}

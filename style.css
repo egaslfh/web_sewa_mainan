@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2f7;
+    color: #1b1f27;
+}
+
+header {
+    background: linear-gradient(135deg, #0c5b9f 0%, #3a9ad9 100%);
+    color: #fff;
+    padding: 24px 0;
+}
+
+header .container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 2.5vw, 3rem);
+}
+
+header p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 24px 0;
+}
+
+.notifications, .toy-list {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.notifications h2, .toy-list h2 {
+    margin-top: 0;
+}
+
+.cards {
+    display: grid;
+    gap: 18px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #d9e1ec;
+    background: #f8fbff;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.status.available {
+    color: #0c7c45;
+    font-weight: 700;
+}
+
+.status.rented {
+    color: #bf3c3c;
+    font-weight: 700;
+}
+
+.actions {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.actions label {
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.actions input {
+    width: 72px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+.total-cost {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #2f4b75;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:not(.return-button) {
+    background: #0c5b9f;
+    color: #fff;
+}
+
+button.return-button {
+    background: #f97316;
+    color: #fff;
+}
+
+footer {
+    text-align: center;
+    padding: 16px 0 40px;
+    color: #545e6f;
+}
+
+@media (min-width: 720px) {
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1080px) {
+    .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
