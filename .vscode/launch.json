@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Package: tugas_skillvul",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "tugas_skillvul"
+        }
+    ]
+}
